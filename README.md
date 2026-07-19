@@ -32,6 +32,8 @@ This took way too long than I anticipated probably because I had to read and sea
 
 ## Schematic
 
+![Schematic 1](<Images/Screenshot 2026-07-19 at 5.55.57 PM.png>)
+
 ![Schematic 1](<Images/Screenshot 2026-06-27 at 4.55.15 PM.png>)
 
 ![Schematic 2](<Images/Screenshot 2026-06-27 at 4.56.13 PM.png>)
